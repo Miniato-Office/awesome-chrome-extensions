@@ -83,6 +83,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python)
 ## Shopping
 ## Social and Communication
 * [WA Bulk Message Sender](https://chrome.google.com/webstore/detail/wa-bulk-message-sender/fhkimgpddcmnleeaicdjggpedegolbkb) - The most powerful WhatsApp sender, send WhatsApp bulk message without saving number.
+* [Mastros](https://www.mastros.online/) - Export WhatsApp Web and Telegram data — group members, messages, contacts and media — to CSV, JSON, or JSONL. Local, browser-based processing.
 ## Travel
 ## Writing
 * [Grammarly](https://chrome.google.com/webstore/detail/grammarly-grammar-checker/kbfnbcaeplbcioakkpcpgfkobkghlhen?hl=en) - A Grammar Checker and an AI writing app
