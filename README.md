@@ -56,6 +56,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python)
 ## Accessibility
 ## AI Powered
 * [Careerflow AI LinkedIn Optimization and more](https://chrome.google.com/webstore/detail/careerflow-ai-linkedin-op/iadokddofjgcgjpjlfhngclhpmaelnli) - Optimize LinkedIn profile with AI
+* [PrivacyScrubber](https://chromewebstore.google.com/detail/privacyscrubber-%E2%80%94-pii-red/pimoejgefeilajmmbpghifdmhdlkgjol) - 100% client-side, zero-trust PII masking and data sanitization for ChatGPT, Claude, and Gemini inside your browser.
 ## Business
 ## Dark Theme
 ## Designer Tools
