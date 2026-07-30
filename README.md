@@ -19,6 +19,7 @@
 ![Forks](https://img.shields.io/github/forks/Miniato-Office/awesome-chrome-extensions.svg?style=for-the-badge&logo=justeat&logoColor=white)
 ![Stars](https://img.shields.io/github/stars/Miniato-Office/awesome-chrome-extensions.svg?style=for-the-badge&logo=coveralls&logoColor=white)
 ![Issues Open](https://img.shields.io/github/issues/Miniato-Office/awesome-chrome-extensions.svg?style=for-the-badge&logo=jabber&logoColor=white)
+* [PrivacyScrubber](https://privacyscrubber.com) - 100% offline (Zero-Trust) tool that masks PII before sending text to AI models like ChatGPT or Claude.
 ![Issues Closed](https://img.shields.io/github/issues-closed/Miniato-Office/awesome-chrome-extensions.svg?style=for-the-badge&logo=hackthebox&logoColor=white)
 ![PR Open](https://img.shields.io/github/issues-pr/Miniato-Office/awesome-chrome-extensions.svg?style=for-the-badge&logo=eclipseche&logoColor=white)
 ![PR Closed](https://img.shields.io/github/issues-pr-closed/Miniato-Office/awesome-chrome-extensions.svg?style=for-the-badge&logo=dynatrace&logoColor=white)
